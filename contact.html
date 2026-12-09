@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Alassane Falaye Keita</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Me contacter</h1>
+        <p>Vous souhaitez échanger avec moi ? N'hésitez pas à me contacter.</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html">Mes projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Mes coordonnées</h2>
+
+            <p>Email : alassanefalayekeita@gmail.com</p>
+            <p>Formation : Bachelor 1 en Intelligence Artificielle - ECE Paris</p>
+        </section>
+
+        <section>
+            <h2>Envoyer un message</h2>
+
+            <form action="#" method="get">
+
+                <label for="nom">Votre nom :</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <br><br>
+
+                <label for="email">Votre email :</label>
+                <input type="email" id="email" name="email" required>
+
+                <br><br>
+
+                <label for="sujet">Sujet :</label>
+                <select id="sujet" name="sujet">
+                    <option value="">Choisir...</option>
+                    <option value="stage">Proposition de stage</option>
+                    <option value="projet">Projet informatique</option>
+                    <option value="autre">Autre</option>
+                </select>
+
+                <br><br>
+
+                <label for="message">Votre message :</label>
+                <textarea id="message" name="message" required></textarea>
+
+        
+
+                <p>Comment souhaitez-vous être contacté ?</p>
+
+                <input type="radio" id="mail" name="canal" value="mail">
+                <label for="mail">Par email</label>
+
+                <input type="radio" id="tel" name="canal" value="tel">
+                <label for="tel">Par téléphone</label>
+
+                <br><br>
+
+                <button type="submit">Envoyer</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+      
+    </footer>
+
+</body>
+</html>
