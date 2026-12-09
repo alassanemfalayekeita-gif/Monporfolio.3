@@ -1,9 +1,12 @@
 <!DOCTYPE html>
-
 <html lang="fr">
-<head> 
-      <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Mes projets - Alassane Falaye Keita\</title> 
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mes projets - Alassane Falaye Keita</title>
+
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -23,65 +26,94 @@
 </header>
 
 <main>
+
     <section>
         <h2>Mon parcours en informatique</h2>
+
         <p>
             Je découvre progressivement le développement informatique
             à travers différents exercices et projets réalisés durant
             ma formation à ECE Paris.
         </p>
     </section>
-<section>
+
+   <section id="recherche-projets">
+
     <h2>Mes réalisations</h2>
 
-    <article class="projet" id="projet-1">
-        <h3>Mon portfolio personnel</h3>
-        <p>Création de mon premier site web avec HTML.</p>
-    </article>
+    <select id="filtre-langage">
+    
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="C">C</option>
+    </select>
 
-    <article class="projet" id="projet-2">
-        <h3>Programmation en langage C</h3>
-        <p>Réalisation d'exercices pour apprendre les bases de la programmation.</p>
-    </article>
+    <div id="liste-projets"></div>
 
-    <article class="projet vedette" id="projet-3">
-        <h3>Projet GitHub en équipe</h3>
-        <p>Création d'un site de présentation avec HTML et GitHub.</p>
-    </article>
-    <h3>Résumé de mes projets</h3>
-
-<table>
-    <tr>
-        <th>Projet</th>
-        <th>Technologies</th>
-        <th>Année</th>
-    </tr>
-
-    <tr>
-        <td>Portfolio personnel</td>
-        <td>HTML</td>
-        <td>2026</td>
-    </tr>
-
-    <tr>
-        <td>Programmation en C</td>
-        <td>Langage C</td>
-        <td>2026</td>
-    </tr>
-
-    <tr>
-        <td>Projet GitHub en équipe</td>
-        <td>HTML, GitHub</td>
-        <td>2026</td>
-    </tr>
-</table>
 </section>
+
+    <section id="recherche-projets">
+
+        <h2>Mes projets informatiques</h2>
+
+        <input
+            type="text"
+            id="recherche"
+            placeholder="Rechercher un projet..."
+        >
+
+        <select id="filtre-langage">
+            <option value="tous">Tous les langages</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="C">C</option>
+        </select>
+
+        <div id="liste-projets"></div>
+
+    </section>
+
+    <section>
+
+        <h2>Tableau récapitulatif</h2>
+
+        <table>
+            <tr>
+                <th>Projet</th>
+                <th>Technologies</th>
+                <th>Année</th>
+            </tr>
+
+            <tr>
+                <td>Portfolio personnel</td>
+                <td>HTML</td>
+                <td>2026</td>
+            </tr>
+
+            <tr>
+                <td>Programmation en C</td>
+                <td>Langage C</td>
+                <td>2026</td>
+            </tr>
+
+            <tr>
+                <td>Projet GitHub en équipe</td>
+                <td>HTML, GitHub</td>
+                <td>2026</td>
+            </tr>
+        </table>
+
+    </section>
+
 </main>
 
 <footer>
-
+    <p>© 2026 Alassane Falaye Keita</p>
 </footer>
 
+<script src="js/projets.js"></script>
 
-</body> 
+</body>
 </html>

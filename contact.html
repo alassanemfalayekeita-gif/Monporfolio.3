@@ -28,13 +28,24 @@
             <h2>Mes coordonnées</h2>
 
             <p>Email : alassanefalayekeita@gmail.com</p>
+            <p>Numero : +33 06 05 58 03 55</p>
+            <br>
             <p>Formation : Bachelor 1 en Intelligence Artificielle - ECE Paris</p>
         </section>
-
         <section>
             <h2>Envoyer un message</h2>
 
             <form action="#" method="get">
+                <p>Quels sont vos centres d'intérêt ?</p> <br>
+<input type="checkbox" id="informatique" name="interet" value="informatique">
+<label for="informatique">Informatique</label> <br>
+<input type="checkbox" id="ia" name="interet" value="ia">
+<label for="ia">Intelligence artificielle</label> <br>
+
+<input type="checkbox" id="web" name="interet" value="web">
+<label for="web">Développement web</label><br>
+<label for="age">Votre âge :</label>
+<input type="number" id="age" name="age"><br>
 
                 <label for="nom">Votre nom :</label>
                 <input type="text" id="nom" name="nom" required>
@@ -72,6 +83,7 @@
                 <br><br>
 
                 <button type="submit">Envoyer</button>
+                
 
             </form>
         </section>

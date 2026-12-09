@@ -105,3 +105,260 @@ tr:last-child td {
     transform: translateY(-3px);
 }
 
+#recherche,
+#filtre-langage {
+
+    padding: 12px;
+    margin: 10px 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+
+}
+
+#liste-projets {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+
+}
+
+.projet {
+
+    padding: 20px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+.projet h3 {
+
+    margin-bottom: 10px;
+
+}
+
+
+    /* Corps de la page */
+    body {
+        font-size: 15px;
+        margin: 0;
+    }
+
+    /* En-tête */
+    header {
+        padding: 20px 12px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    /* Menu de navigation */
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 0;
+    }
+
+    nav ul li {
+        list-style: none;
+    }
+
+    /* Contenu principal */
+    main {
+        width: 92%;
+        margin: auto;
+    }
+
+    section {
+        margin-bottom: 25px;
+    }
+
+    /* Titres */
+    h2 {
+        font-size: 21px;
+    }
+
+    /* Barre de recherche */
+    #recherche {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px;
+        margin-bottom: 12px;
+    }
+
+    /* Filtre */
+    #filtre-langage {
+        width: 100%;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    /* Cartes des projets */
+    .projet {
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 15px;
+    }
+
+    /* Tableau */
+    table {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px 5px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Pied de page */
+    footer {
+        text-align: center;
+        padding: 15px;
+    }
+}
+
+
+    header nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        padding: 0;
+        margin: 15px 0;
+        flex-wrap: nowrap;
+    }
+
+    header nav ul li {
+        list-style: none;
+        white-space: nowrap;
+    }
+
+    header nav ul li a {
+        font-size: 14px;
+    }
+
+}
+/* ADAPTATION AUX TELEPHONES */
+@media screen and (max-width: 768px) {
+
+    body {
+        font-size: 15px;
+        margin: 0;
+    }
+
+    header {
+        padding: 20px 12px;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    /* MENU HORIZONTAL */
+    header nav ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        padding: 0;
+        margin: 15px auto;
+        flex-wrap: nowrap;
+    }
+
+    header nav ul li {
+        list-style: none;
+        white-space: nowrap;
+    }
+
+    header nav ul li a {
+        font-size: 14px;
+        margin-right: 0;
+    }
+
+    main {
+        width: 92%;
+        margin: auto;
+    }
+
+    section {
+        margin-bottom: 25px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    #recherche,
+    #filtre-langage {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px;
+        margin: 8px 0;
+    }
+
+    #liste-projets {
+        grid-template-columns: 1fr;
+    }
+
+    .projet {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 8px 5px;
+        overflow-wrap: anywhere;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+    }
+}
+
+    header nav ul {
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        padding: 0;
+        margin: 15px auto;
+        flex-wrap: nowrap;
+    }
+
+    header nav ul li {
+        display: inline-block;
+        list-style: none;
+        white-space: nowrap;
+    }
+
+    header nav ul li a {
+        font-size: 14px;
+    }
+
+}
+/* PHOTO DE PRESENTATION */
+main img {
+    display: block;
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+    object-fit: cover;
+}

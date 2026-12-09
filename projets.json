@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "nom": "Jeu de réaction",
+        "langage": "HTML, CSS, JavaScript",
+        "description": "Un jeu qui teste la rapidité de réaction."
+    },
+    {
+        "id": 2,
+        "nom": "Calculatrice",
+        "langage": "HTML, CSS, JavaScript",
+        "description": "Une calculatrice interactive."
+    }
+]
